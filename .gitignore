@@ -1,0 +1,17 @@
+# Node
+node_modules/
+
+# Environment
+.env
+
+# Logs
+*.log
+
+# OS / System
+AppData/
+Thumbs.db
+.DS_Store
+
+# MongoDB / Cache
+dump/
+tmp/
